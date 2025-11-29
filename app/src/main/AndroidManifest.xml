@@ -13,7 +13,7 @@
         android:theme="@style/Theme.Actividad1_4">
         <activity
             android:name=".Calendario"
-            android:exported="false" />
+            android:exported="true" />
         <activity
             android:name=".MainActivity"
             android:exported="true">
